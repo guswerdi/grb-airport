@@ -86,7 +86,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-jimbaran",
     description: "Renowned beachfront seafood barbecue shacks on the sand, tranquil sunset bays, and secluded clifftop luxury.",
     metaDescription: "The closest luxury beach to DPS: 15 min to Jimbaran seafood BBQ shacks and AYANA. All-in {price}, luggage help included.",
-    popularHotels: ["AYANA Resort & Rock Bar", "Four Seasons Jimbaran", "InterContinental Bali Resort", "Mövenpick Resort Jimbaran", "RIMBA by AYANA"],
+    popularHotels: ["AYANA Resort & Rock Bar", "Four Seasons Jimbaran", "InterContinental Bali Resort", "Mövenpick Resort Jimbaran", "RIMBA by AYANA", "Raffles Bali"],
     trafficTip: "Closest luxury resort destination from DPS Airport. Quick and smooth 15-minute drive.",
     rates: {
       standard: 250000,
@@ -107,7 +107,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-seminyak",
     description: "Cosmopolitan hub with world-class beach clubs (Ku De Ta, Potato Head), designer boutiques, and sunset dining.",
     metaDescription: "Skip the taxi queue to Seminyak and Petitenget beach clubs. Private car from {price}, chauffeur waits with your name sign.",
-    popularHotels: ["W Bali Seminyak", "The Legian", "Alila Seminyak", "Hotel Indigo", "Potato Head Suites", "The Oberoi"],
+    popularHotels: ["W Bali Seminyak", "The Legian", "Alila Seminyak", "Hotel Indigo Seminyak", "Potato Head Suites", "The Oberoi", "Courtyard by Marriott Seminyak", "Double-Six Luxury Hotel"],
     trafficTip: "Sunset beachgoers cause slow traffic on Jl. Kayu Aya (Eat Street) from 5 PM onwards. Drivers navigate back lanes seamlessly.",
     rates: {
       standard: 250000,
@@ -128,7 +128,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-nusa-dua",
     description: "Gated 5-star beachfront enclave with manicured golf courses, calm swimming beaches, and family water sports.",
     metaDescription: "Nusa Dua ITDC resorts via the Mandara ocean tollway, 25 min from DPS. Book {price} for 1-4 pax, toll and parking included.",
-    popularHotels: ["The Mulia", "Grand Hyatt Bali", "Ayodya Resort Bali", "Melia Bali", "St. Regis Bali (Beachfront)", "Sofitel Nusa Dua", "Merusaka Nusa Dua"],
+    popularHotels: ["The Mulia", "Grand Hyatt Bali", "Ayodya Resort Bali", "Melia Bali", "St. Regis Bali (Beachfront)", "Sofitel Nusa Dua", "Merusaka Nusa Dua", "The Westin Resort Nusa Dua"],
     trafficTip: "Extremely fast and smooth transfer via the scenic Bali Mandara Ocean Tollway (toll fee included with our service).",
     rates: {
       standard: 250000,
@@ -172,7 +172,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-sanur",
     description: "Relaxed coastal resort town with serene sunrise beachfront boardwalks and the primary harbor to Nusa Penida.",
     metaDescription: "Catch the Nusa Penida and Lembongan fast boats from Sanur harbor, 35 min from DPS. From {price}, early morning pickups available.",
-    popularHotels: ["Andaz Bali", "Hyatt Regency Bali", "Maya Sanur", "InterContinental Bali Sanur", "Puri Santrian"],
+    popularHotels: ["Andaz Bali", "Hyatt Regency Bali", "Maya Sanur", "InterContinental Bali Sanur", "Puri Santrian", "The Meru Sanur"],
     trafficTip: "Smooth transit via the Ngurah Rai Bypass road. Morning fast boat departures run 7 AM - 9 AM.",
     rates: {
       standard: 275000,
@@ -237,7 +237,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-canggu",
     description: "Trending surfer, digital nomad, and nightlife hotspot with chic cafes, beach clubs (Finns, Atlas), and ocean villas.",
     metaDescription: "Surfboard-friendly transfers to Canggu, Berawa and Batu Bolong, 60 min from DPS. Flat {price}, with free flight delay tracking.",
-    popularHotels: ["COMO Uma Canggu", "Hotel Tugu Bali", "The Slow", "ASTON Canggu", "Secana Beachtown"],
+    popularHotels: ["COMO Uma Canggu", "Hotel Tugu Bali", "The Slow", "ASTON Canggu", "Secana Beachtown", "Holiday Inn Resort Bali Canggu"],
     trafficTip: "The Canggu shortcut and Jl. Pantai Berawa get congested during late afternoons. We utilize optimized alternate routes.",
     rates: {
       standard: 325000,
@@ -258,7 +258,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-uluwatu",
     description: "Clifftop majesty overlooking world-class surf breaks, sunset temples, and ultra-luxury clifftop resorts.",
     metaDescription: "Drop-off at Uluwatu, Bingin and Padang Padang clifftop villas, 65 min from DPS. Flat {price}, luggage and board handling.",
-    popularHotels: ["Bulgari Resort Bali", "Alila Villas Uluwatu", "Six Senses Uluwatu", "Anantara Uluwatu", "Jumeirah Bali", "Radisson Blu Uluwatu"],
+    popularHotels: ["Bulgari Resort Bali", "Alila Villas Uluwatu", "Six Senses Uluwatu", "Anantara Uluwatu", "Jumeirah Bali", "Radisson Blu Uluwatu", "Umana Bali (LXR)", "Renaissance Bali Uluwatu"],
     trafficTip: "Hilly roads and temple sunset traffic near Uluwatu Temple around 5:30 PM - 7 PM for the Kecak Fire Dance.",
     rates: {
       standard: 325000,
@@ -281,7 +281,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-ubud",
     description: "Bali's cultural, yoga, and wellness sanctuary surrounded by lush rainforests and artistic heritage.",
     metaDescription: "Door-to-door Ubud villa transfers through Sayan and Monkey Forest, 90 min from DPS. Fixed {price}, toll and parking included.",
-    popularHotels: ["Four Seasons Sayan", "Mandapa Ritz-Carlton", "Kamandalu", "Viceroy Bali", "Alila Ubud", "Bisma Eight"],
+    popularHotels: ["Four Seasons Sayan", "Mandapa Ritz-Carlton", "Kamandalu", "Viceroy Bali", "Alila Ubud", "Bisma Eight", "Maya Ubud Resort & Spa", "The Westin Resort & Spa Ubud"],
     trafficTip: "Afternoon arrivals (3 PM - 7 PM) can experience moderate traffic through Batubulan; our drivers choose the bypass tollway to avoid bottlenecks.",
     rates: {
       standard: 400000,

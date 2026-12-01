@@ -256,8 +256,10 @@ export const RouteLandingPage: React.FC<RouteLandingPageProps> = ({
             src={heroImage}
             alt={`Bali Airport to ${destination.name} Private Transfer`}
             fill
-            priority
+            preload
             fetchPriority="high"
+            quality={40}
+            sizes="100vw"
             className="object-cover opacity-25"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/80 to-slate-900/60" />
@@ -530,10 +532,10 @@ export const RouteLandingPage: React.FC<RouteLandingPageProps> = ({
             {/* Popular Hotels Served */}
             <section className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-xs">
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
-                Popular Hotels &amp; Resorts Served in {shortDestName}
+                5-Star Resorts &amp; Hotels Served in {shortDestName} (Direct Airport Pickup)
               </h2>
-              <p className="text-slate-500 text-xs sm:text-sm mb-4">
-                Direct luggage handling and door-to-door drops from Bali Airport (DPS) to all {shortDestName} hotels, resorts, and private villas (fixed from {formatPrice(destination.rates.standard, "IDR")} per car):
+              <p className="text-slate-600 text-xs sm:text-sm mb-4">
+                Direct Bali Airport (DPS) hotel transfer and resort lobby drop-off across {shortDestName}—including security-gate coordination, luggage assistance, and Comfort Innova or VIP Alphard upgrades (fixed from {formatPrice(destination.rates.standard, "IDR")} per car):
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
                 {destination.popularHotels.map((hotel, idx) => (
@@ -548,6 +550,17 @@ export const RouteLandingPage: React.FC<RouteLandingPageProps> = ({
                   </div>
                 ))}
               </div>
+              <div className="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+                <span>
+                  Splitting your Bali stay and moving from {shortDestName} to another hotel later?
+                </span>
+                <Link
+                  href="/bali-hotel-to-hotel-transfer"
+                  className="font-semibold text-emerald-700 hover:text-emerald-800 underline underline-offset-2"
+                >
+                  Book a Bali Hotel-to-Hotel Transfer →
+                </Link>
+              </div>
             </section>
 
             {/* Taxi vs Grab vs Private Transfer Comparison */}
@@ -556,10 +569,10 @@ export const RouteLandingPage: React.FC<RouteLandingPageProps> = ({
               className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-xs"
             >
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-2">
-                Bali Airport to {shortDestName}: Private Transfer vs Grab vs Airport Taxi
+                Bali Airport to {shortDestName} Taxi Fare &amp; Grab Price vs. Private Transfer
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mb-5">
-                Unlike Grab or Gojek—which are not allowed to pick up at the immediate DPS arrivals exit curb and add airport lounge surcharges, peak-hour surge, and toll fees extra—our chauffeur meets you right outside customs at the Circle K exit gate at a 100% fixed price.
+                Comparing a Bali Airport to {shortDestName} taxi fare or Grab price against a pre-booked private chauffeur? Unlike Grab or Gojek—which are not allowed to pick up at the immediate DPS arrivals exit curb and add airport lounge surcharges, peak-hour surge, and toll fees extra—our chauffeur meets you right outside customs at the Circle K exit gate at a 100% fixed price.
               </p>
 
               <div className="overflow-x-auto border border-slate-200 rounded-xl">
@@ -574,7 +587,7 @@ export const RouteLandingPage: React.FC<RouteLandingPageProps> = ({
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
-                      <td className="py-3 px-4 font-semibold text-slate-900">Fare to {shortDestName}</td>
+                      <td className="py-3 px-4 font-semibold text-slate-900">Taxi Fare / Rate to {shortDestName}</td>
                       <td className="py-3 px-4 bg-emerald-50/40 font-bold text-emerald-900">
                         Fixed {formatPrice(destination.rates.standard, "IDR")} / car (all-in)
                       </td>

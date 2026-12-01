@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { RouteLandingPage } from "@/components/RouteLandingPage";
 import { routeDescription, routeTitle } from "@/components/RoutePageFactory";
-import { BALI_DESTINATIONS } from "@/data/destinations";
+import { BALI_DESTINATIONS, formatPrice } from "@/data/destinations";
 import { fetchLiveExchangeRates } from "@/lib/exchangeRates";
 
 export const revalidate = 21600;
@@ -12,6 +12,14 @@ const ubudDest = BALI_DESTINATIONS.find((d) => d.id === "ubud")!;
 export const metadata: Metadata = {
   title: routeTitle(ubudDest),
   description: routeDescription(ubudDest),
+  keywords: [
+    "bali airport transfer to ubud",
+    "bali airport to ubud taxi fare",
+    "bali airport to ubud price",
+    "bali airport to ubud grab price",
+    "four seasons sayan airport transfer",
+    "mandapa ubud airport transfer",
+  ],
   alternates: {
     canonical: "https://greatbaliairporttransfer.com/bali-airport-transfer-to-ubud",
   },
@@ -26,6 +34,7 @@ export const metadata: Metadata = {
 
 export default async function UbudRoutePage() {
   const fx = await fetchLiveExchangeRates();
+  const idrEn = (n: number) => `IDR ${n.toLocaleString("en-US")}`;
   const tips = [
     "Distance from Bali Airport (DPS) to Ubud is 38 km, taking 60–75 minutes off-peak and 75–95 minutes during peak afternoon rush (3 PM–7 PM).",
     "Our drivers take the Ida Bagus Mantra Bypass or Tollway to avoid the congested Batubulan town center.",
@@ -36,9 +45,13 @@ export default async function UbudRoutePage() {
 
   const faqs = [
     {
-      question: "How much is a taxi or private transfer from Bali Airport to Ubud?",
+      question: "How much is a taxi fare or private transfer from Bali Airport to Ubud?",
+      answer: `Our guaranteed fixed price from Bali Airport (DPS) to Central Ubud is ${idrEn(ubudDest.rates.standard)} (~${formatPrice(ubudDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(ubudDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(ubudDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(ubudDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Tegallalang and Payangan north of Ubud, rates start from IDR 450,000. All tolls, airport parking, and fuel are included with zero midnight surcharge.`,
+    },
+    {
+      question: "Do you drop off at Four Seasons Sayan, Mandapa Ritz-Carlton, Viceroy Bali, and Ubud resorts?",
       answer:
-        "Our guaranteed fixed price from Bali Airport (DPS) to Central Ubud is IDR 400,000 (~$25 USD) per Standard Car (Toyota Avanza, 1–4 pax), IDR 500,000 per Comfort Car (Innova Zenix, 1–5 pax), IDR 800,000 per Big Van (12-seat HiAce), and IDR 1,200,000 per VIP Luxury Toyota Alphard. For Tegallalang and Payangan north of Ubud, rates start from IDR 450,000. All tolls, airport parking, and fuel are included with zero midnight surcharge.",
+        "Yes—we provide direct Bali Airport (DPS) lobby drop-offs to Four Seasons Resort Bali at Sayan, Mandapa a Ritz-Carlton Reserve, Viceroy Bali, Kamandalu Ubud, Alila Ubud, Bisma Eight, Maya Ubud, The Westin Resort & Spa Ubud, and private jungle villas throughout Ubud.",
     },
     {
       question: "What is the distance from Bali Airport to Ubud and how far is the drive?",

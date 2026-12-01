@@ -60,13 +60,16 @@ export function routeDescription(dest: Destination): string {
 
 /** Shared metadata for all hardcoded route landing pages. */
 export function routeMetadata(dest: Destination): Metadata {
+  const shortLower = dest.metaName.toLowerCase();
   return {
     title: routeTitle(dest),
     description: routeDescription(dest),
     keywords: [
-      `bali airport transfer to ${dest.name.toLowerCase()}`,
-      `bali airport to ${dest.name.toLowerCase()} taxi cost`,
-      `denpasar airport to ${dest.name.toLowerCase()} transfer`,
+      `bali airport transfer to ${shortLower}`,
+      `bali airport to ${shortLower} taxi fare`,
+      `bali airport to ${shortLower} price`,
+      `bali airport to ${shortLower} grab price`,
+      `denpasar airport to ${shortLower} transfer`,
     ],
     alternates: {
       canonical: `${BASE}/${dest.slug}`,
@@ -89,6 +92,8 @@ export async function GenericRouteContent({ destination }: { destination: Destin
     domesticBefore: "2.5 – 3.5 hrs",
   };
   const hotelSample = destination.popularHotels.slice(0, 3).join(", ");
+  const resortFaqList = destination.popularHotels.slice(0, 4).join(", ");
+  const idrEn = (n: number) => `IDR ${n.toLocaleString("en-US")}`;
 
   const regionTip =
     destination.region === "North & East Bali"
@@ -107,8 +112,12 @@ export async function GenericRouteContent({ destination }: { destination: Destin
 
   const faqs = [
     {
-      question: `How much is a private transfer from Bali Airport (DPS) to ${shortName}?`,
-      answer: `Flat one-way rates per vehicle are ${formatPrice(destination.rates.standard, "IDR")} (~${formatPrice(destination.rates.standard, "USD", fx.rates)}) for a Standard Car (Avanza/Veloz, 1–4 pax), ${formatPrice(destination.rates.comfort, "IDR")} for a Comfort Car (Innova Zenix, 1–5 pax), ${formatPrice(destination.rates.van, "IDR")} for a 12-seat HiAce van, and ${formatPrice(destination.rates.luxury, "IDR")} for a VIP Luxury Toyota Alphard (1–5 pax). Same flat rate 24/7 with zero midnight surcharge.`,
+      question: `How much is a taxi fare or private transfer from Bali Airport (DPS) to ${shortName}?`,
+      answer: `Flat one-way rates per vehicle are ${idrEn(destination.rates.standard)} (~${formatPrice(destination.rates.standard, "USD", fx.rates)}) for a Standard Car (Avanza/Veloz, 1–4 pax), ${idrEn(destination.rates.comfort)} for a Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(destination.rates.van)} for a 12-seat HiAce van, and ${idrEn(destination.rates.luxury)} for a VIP Luxury Toyota Alphard (1–5 pax). Same flat rate 24/7 with zero midnight surcharge.`,
+    },
+    {
+      question: `Do you offer direct Bali Airport pickup to ${resortFaqList} and other ${shortName} resorts?`,
+      answer: `Yes—we provide direct door-to-door Bali Airport (DPS) pickups and lobby drop-offs for ${destination.popularHotels.join(", ")}, and every hotel or private villa across ${shortName}, with luggage assistance and resort security-gate coordination included.`,
     },
     {
       question: `How far is Bali Airport to ${shortName} and how long does the drive take?`,
@@ -132,7 +141,7 @@ export async function GenericRouteContent({ destination }: { destination: Destin
     },
     {
       question: `Can I book a ${shortName} to Bali Airport return transfer back to DPS?`,
-      answer: `Yes—${shortName} to Bali Airport (DPS) departure transfers cost the exact same fixed rate (${formatPrice(destination.rates.standard, "IDR")} Standard Car) with free 24-hour cancellation. We recommend leaving ${shortName} ${leaveGuide.internationalBefore} prior to International flights (${leaveGuide.domesticBefore} for Domestic).`,
+      answer: `Yes—${shortName} to Bali Airport (DPS) departure transfers cost the exact same fixed rate (${idrEn(destination.rates.standard)} Standard Car) with free 24-hour cancellation. We recommend leaving ${shortName} ${leaveGuide.internationalBefore} prior to International flights (${leaveGuide.domesticBefore} for Domestic).`,
     },
   ];
 

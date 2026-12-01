@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { RouteLandingPage } from "@/components/RouteLandingPage";
 import { routeDescription, routeTitle } from "@/components/RoutePageFactory";
-import { BALI_DESTINATIONS } from "@/data/destinations";
+import { BALI_DESTINATIONS, formatPrice } from "@/data/destinations";
 import { fetchLiveExchangeRates } from "@/lib/exchangeRates";
 
 export const revalidate = 21600;
@@ -12,6 +12,15 @@ const nusaDuaDest = BALI_DESTINATIONS.find((d) => d.id === "nusa-dua")!;
 export const metadata: Metadata = {
   title: routeTitle(nusaDuaDest),
   description: routeDescription(nusaDuaDest),
+  keywords: [
+    "bali airport transfer to nusa dua",
+    "bali airport to nusa dua taxi fare",
+    "bali airport to nusa dua price",
+    "bali airport to nusa dua grab price",
+    "melia bali airport transfer",
+    "grand hyatt bali airport transfer",
+    "the mulia bali airport transfer",
+  ],
   alternates: {
     canonical: "https://greatbaliairporttransfer.com/bali-airport-transfer-to-nusa-dua",
   },
@@ -26,18 +35,18 @@ export const metadata: Metadata = {
 
 export default async function NusaDuaRoutePage() {
   const fx = await fetchLiveExchangeRates();
+  const idrEn = (n: number) => `IDR ${n.toLocaleString("en-US")}`;
   const tips = [
     "Nusa Dua is 14 km from Bali Airport (DPS). Via the Bali Mandara Ocean Tollway, the drive takes only 20–25 minutes off-peak and 25–35 minutes during peak hours.",
     "The electronic toll fee for the Bali Mandara ocean highway is 100% included in our fixed rate—you never pay extra for toll cards or airport parking.",
-    "Headed to the gated ITDC resort enclave (Grand Hyatt, Ayodya Resort Bali, Melia, St. Regis, Sofitel, Merusaka, or The Mulia)? Our drivers coordinate directly with resort security gates to drop you right at your lobby.",
+    "Headed to the gated ITDC resort enclave (Grand Hyatt, Ayodya Resort Bali, Melia Bali, The Westin Resort Nusa Dua, St. Regis, Sofitel, Merusaka, or The Mulia)? Our drivers coordinate directly with resort security gates to drop you right at your lobby.",
     "Returning from Nusa Dua to Bali Airport? Schedule hotel pickup 3.5–4 hours before International flights (2.5–3 hours for Domestic).",
   ];
 
   const faqs = [
     {
-      question: "How much is a taxi or private transfer from Bali Airport to Nusa Dua?",
-      answer:
-        "Our fixed all-inclusive rate from Bali Airport (DPS) to Nusa Dua (ITDC beachfront enclave) is IDR 250,000 (~$16 USD) per Standard Car (Toyota Avanza, 1–4 pax), IDR 300,000 per Comfort Car (Innova Zenix, 1–5 pax), IDR 600,000 per Big Van (12-seat HiAce), and IDR 750,000 per VIP Luxury Toyota Alphard. For Nusa Dua Hills / Sawangan (Apurva Kempinski, Ritz-Carlton, Hilton), rates start from IDR 275,000. Bali Mandara Ocean Tollway fees are 100% included.",
+      question: "How much is a taxi fare or private transfer from Bali Airport to Nusa Dua?",
+      answer: `Our fixed all-inclusive rate from Bali Airport (DPS) to Nusa Dua (ITDC beachfront enclave) is ${idrEn(nusaDuaDest.rates.standard)} (~${formatPrice(nusaDuaDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(nusaDuaDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(nusaDuaDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(nusaDuaDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Nusa Dua Hills / Sawangan (Apurva Kempinski, Ritz-Carlton, Hilton), rates start from IDR 275,000. Bali Mandara Ocean Tollway fees are 100% included.`,
     },
     {
       question: "How far is Bali Airport to Nusa Dua and how long does the drive take?",

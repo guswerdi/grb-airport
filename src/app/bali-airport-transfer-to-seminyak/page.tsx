@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { RouteLandingPage } from "@/components/RouteLandingPage";
 import { routeDescription, routeTitle } from "@/components/RoutePageFactory";
-import { BALI_DESTINATIONS } from "@/data/destinations";
+import { BALI_DESTINATIONS, formatPrice } from "@/data/destinations";
 import { fetchLiveExchangeRates } from "@/lib/exchangeRates";
 
 export const revalidate = 21600;
@@ -12,6 +12,14 @@ const seminyakDest = BALI_DESTINATIONS.find((d) => d.id === "seminyak")!;
 export const metadata: Metadata = {
   title: routeTitle(seminyakDest),
   description: routeDescription(seminyakDest),
+  keywords: [
+    "bali airport transfer to seminyak",
+    "bali airport to seminyak taxi fare",
+    "bali airport to seminyak price",
+    "bali airport to seminyak grab price",
+    "w bali seminyak airport transfer",
+    "hotel indigo seminyak airport transfer",
+  ],
   alternates: {
     canonical: "https://greatbaliairporttransfer.com/bali-airport-transfer-to-seminyak",
   },
@@ -26,18 +34,23 @@ export const metadata: Metadata = {
 
 export default async function SeminyakRoutePage() {
   const fx = await fetchLiveExchangeRates();
+  const idrEn = (n: number) => `IDR ${n.toLocaleString("en-US")}`;
   const tips = [
     "Bali Airport (DPS) to Seminyak distance is 12 km, taking 25–35 minutes off-peak and 40–55 minutes during sunset peak hours.",
     "During sunset rush hour (5 PM - 7:30 PM), Sunset Road and Jl. Kayu Aya (Eat Street) experience heavy traffic. Our drivers use quiet backstreets to reach your villa faster.",
-    "Heading straight to Ku De Ta, Potato Head, W Bali, or Petitenget? We carry your luggage directly into the hotel lobby or villa entrance.",
+    "Heading straight to Ku De Ta, Potato Head, W Bali, Hotel Indigo, or Petitenget? We carry your luggage directly into the hotel lobby or villa entrance.",
     "Returning from Seminyak to Bali Airport later? Schedule hotel pickup 4–4.5 hours before International flights (3–3.5 hours for Domestic).",
   ];
 
   const faqs = [
     {
-      question: "How much is a taxi or private transfer from Bali Airport to Seminyak?",
+      question: "How much is a taxi fare or private transfer from Bali Airport to Seminyak?",
+      answer: `Our fixed price from Bali Airport (DPS) to Seminyak and Petitenget is ${idrEn(seminyakDest.rates.standard)} (~${formatPrice(seminyakDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(seminyakDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(seminyakDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(seminyakDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included with zero midnight surcharge.`,
+    },
+    {
+      question: "Do you offer direct Bali Airport pickup to W Bali Seminyak, Hotel Indigo, and Potato Head Suites?",
       answer:
-        "Our fixed price from Bali Airport (DPS) to Seminyak and Petitenget is IDR 250,000 (~$16 USD) per Standard Car (Toyota Avanza, 1–4 pax), IDR 300,000 per Comfort Car (Innova Zenix, 1–5 pax), IDR 600,000 per Big Van (12-seat HiAce), and IDR 750,000 per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included with zero midnight surcharge.",
+        "Yes—we provide direct lobby drop-offs from DPS Airport to W Bali Seminyak, Hotel Indigo Bali Seminyak Beach, Potato Head Suites, Alila Seminyak, The Legian, The Oberoi, Courtyard by Marriott Seminyak, Double-Six Luxury Hotel, and private villas across Petitenget and Oberoi.",
     },
     {
       question: "What is the Bali Airport to Seminyak distance and travel time?",

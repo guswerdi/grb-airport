@@ -128,6 +128,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/bali-hotel-to-hotel-transfer" className="inline-flex items-center min-h-7 py-1 hover:text-white transition-colors">
+                  Bali Hotel-to-Hotel Transfers
+                </Link>
+              </li>
+              <li>
                 <Link href="/bali-airport-transfer-vip-alphard" className="inline-flex items-center min-h-7 py-1 hover:text-white transition-colors">
                   VIP Toyota Alphard Luxury Transfer
                 </Link>

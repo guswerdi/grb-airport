@@ -65,6 +65,7 @@ export function GET() {
 - 12-Seat HiAce Van & Surfboard Transfers: ${BASE_URL}/bali-airport-van-transfer-hiace
 - VIP Luxury Toyota Alphard Transfers: ${BASE_URL}/bali-airport-transfer-vip-alphard
 - Fast-Boat Harbor Transfers (Nusa Penida, Gili Islands, Sanur, Kusamba, Padangbai): ${BASE_URL}/bali-airport-to-fast-boat-harbor
+- Bali Hotel-to-Hotel Transfers (Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Sanur, Munduk, Lovina, Amed — optional sightseeing stops, instant WhatsApp quote): ${BASE_URL}/bali-hotel-to-hotel-transfer
 - Terms, payment methods & cancellation policy: ${BASE_URL}/terms-and-policies
 - WhatsApp (24h): +62 851-9092-0033
 - Email: booking.grb@gmail.com

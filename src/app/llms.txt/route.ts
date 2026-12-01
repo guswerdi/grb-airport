@@ -45,6 +45,7 @@ export async function GET() {
 - [12-seat Toyota HiAce van & surfboard transfers](${BASE_URL}/bali-airport-van-transfer-hiace)
 - [VIP Luxury Toyota Alphard airport transfers](${BASE_URL}/bali-airport-transfer-vip-alphard)
 - [Bali airport to Nusa Penida, Gili Islands & fast-boat harbors](${BASE_URL}/bali-airport-to-fast-boat-harbor)
+- [Bali hotel-to-hotel & private inter-hotel transfers (instant WhatsApp quote)](${BASE_URL}/bali-hotel-to-hotel-transfer)
 - [Terms, payment methods & cancellation policy](${BASE_URL}/terms-and-policies)
 - [Complete service, policy and route reference](${BASE_URL}/llms-full.txt)
 - WhatsApp (24h): +62 851-9092-0033
@@ -74,6 +75,7 @@ ${directQa}
 - Fleet: Standard Car (Toyota Avanza/Veloz, 1-4 pax, 3 large bags), Comfort Car (Toyota Innova Zenix, 1-5 pax, 4 large bags), Big Van (Toyota HiAce Premio, 1-12 pax, 10 suitcases, surfboard friendly up to 7'6"), and VIP Luxury MPV (Toyota Alphard Executive, 1-5 pax, 4 suitcases, captain chairs).
 - Free 60-minute grace wait after landing, English-speaking local Balinese drivers, sanitized baby seats (0-2 yrs) and booster seats (3-7 yrs) at IDR 50,000 per seat per trip.
 - Direct fast-boat harbor transfers from DPS: Sanur Harbor for Nusa Penida/Lembongan (from IDR 275,000) and Padangbai Harbor for Gili Trawangan/Lombok (from IDR 850,000).
+- Private door-to-door hotel-to-hotel transfers between all 18 Bali zones (Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Sanur, Munduk, Lovina, Amed) with optional en-route sightseeing stops—instant upfront fixed quote via WhatsApp.
 - Complimentary quick en-route stop at a bank ATM, Telkomsel SIM kiosk, or licensed money changer on request.
 
 ## Fixed fares from DPS (IDR, all-inclusive, per vehicle)

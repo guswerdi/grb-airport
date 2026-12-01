@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { RouteLandingPage } from "@/components/RouteLandingPage";
 import { routeDescription, routeTitle } from "@/components/RoutePageFactory";
-import { BALI_DESTINATIONS } from "@/data/destinations";
+import { BALI_DESTINATIONS, formatPrice } from "@/data/destinations";
 import { fetchLiveExchangeRates } from "@/lib/exchangeRates";
 
 export const revalidate = 21600;
@@ -12,6 +12,14 @@ const cangguDest = BALI_DESTINATIONS.find((d) => d.id === "canggu")!;
 export const metadata: Metadata = {
   title: routeTitle(cangguDest),
   description: routeDescription(cangguDest),
+  keywords: [
+    "bali airport transfer to canggu",
+    "bali airport to canggu taxi fare",
+    "bali airport to canggu price",
+    "bali airport to canggu grab price",
+    "como uma canggu airport transfer",
+    "bali airport to berawa transfer",
+  ],
   alternates: {
     canonical: "https://greatbaliairporttransfer.com/bali-airport-transfer-to-canggu",
   },
@@ -26,6 +34,7 @@ export const metadata: Metadata = {
 
 export default async function CangguRoutePage() {
   const fx = await fetchLiveExchangeRates();
+  const idrEn = (n: number) => `IDR ${n.toLocaleString("en-US")}`;
   const tips = [
     "The distance from Bali Airport (DPS) to Canggu is 19 km, taking 45–55 minutes off-peak and 60–80 minutes during peak afternoon rush.",
     "Canggu shortcut and Jl. Pantai Berawa get congested late afternoon; our experienced drivers use alternate routes to reach Berawa, Batu Bolong, Echo Beach, and Pererenan villas smoothly.",
@@ -35,9 +44,13 @@ export default async function CangguRoutePage() {
 
   const faqs = [
     {
-      question: "How much is a taxi or private transfer from Bali Airport to Canggu?",
+      question: "How much is a taxi fare or private transfer from Bali Airport to Canggu?",
+      answer: `Our fixed price from Bali Airport (DPS) to Canggu (including Berawa, Batu Bolong, Echo Beach, and Pererenan) is ${idrEn(cangguDest.rates.standard)} (~${formatPrice(cangguDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(cangguDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(cangguDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(cangguDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included.`,
+    },
+    {
+      question: "Do you offer direct Bali Airport pickup to COMO Uma Canggu, Hotel Tugu, and Berawa/Pererenan villas?",
       answer:
-        "Our fixed price from Bali Airport (DPS) to Canggu (including Berawa, Batu Bolong, Echo Beach, and Pererenan) is IDR 325,000 (~$20 USD) per Standard Car (Toyota Avanza, 1–4 pax), IDR 450,000 per Comfort Car (Innova Zenix, 1–5 pax), IDR 700,000 per Big Van (12-seat HiAce), and IDR 1,000,000 per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included.",
+        "Yes—we provide direct Bali Airport (DPS) pickups and door-to-door drops at COMO Uma Canggu, Hotel Tugu Bali, Holiday Inn Resort Bali Canggu, ASTON Canggu Beach Resort, The Slow, Secana Beachtown, and private surf villas across Berawa, Batu Bolong, Echo Beach, and Pererenan.",
     },
     {
       question: "How far is Bali Airport to Canggu and how long does the drive take?",
