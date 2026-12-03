@@ -86,9 +86,9 @@ export const GOOD_TO_KNOW_ITEMS: GoodToKnowItem[] = [
     id: "luggage-fleet",
     category: "Vehicles & Luggage",
     title: "Luggage, Golf Bag & Surfboard Capacities",
-    keyFact: "Standard MPVs hold 3 large suitcases; Innova Zenix fits 4; 12-seat HiAce Premio vans carry 10 bags + surfboards.",
+    keyFact: "Standard MPVs hold 3 large suitcases; Toyota Innova fits 4; 12-seat HiAce Premio vans carry 10 bags + surfboards.",
     summary:
-      "Standard MPVs (Avanza/Veloz) seat 4 passengers with 3 large bags; Comfort SUVs (Innova Zenix) carry 5 with 4 large bags. Traveling with family, golf bags, or surfboards up to 7'6\"? Choose our 12-seat Toyota HiAce Premio van (10 large suitcases).",
+      "Standard MPVs (Avanza/Veloz) seat 4 passengers with 3 large bags; Comfort SUVs (Toyota Innova) carry 5 with 4 large bags. Traveling with family, golf bags, or surfboards up to 7'6\"? Choose our 12-seat Toyota HiAce Premio van (10 large suitcases).",
     iconName: "Luggage",
     badge: "Vehicle Guide",
     faqQuestion: "How much luggage and surfboard gear can each vehicle carry?",

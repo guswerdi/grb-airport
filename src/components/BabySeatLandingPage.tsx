@@ -73,7 +73,7 @@ const FAQS = [
   {
     question: "Which vehicle is best for a family with baby seats and strollers?",
     answer:
-      "For 1 child seat plus 2–3 adults and medium luggage, our Comfort Car (Toyota Innova Zenix) gives generous legroom and cargo space for a stroller. For multiple child seats, 5+ passengers, or double prams, we recommend our Toyota HiAce Premio 12-seater van.",
+      "For 1 child seat plus 2–3 adults and medium luggage, our Comfort Car (Toyota Innova) gives generous legroom and cargo space for a stroller. For multiple child seats, 5+ passengers, or double prams, we recommend our Toyota HiAce Premio 12-seater van.",
   },
   {
     question: "How far in advance should I request a child seat?",
@@ -238,7 +238,7 @@ export const BabySeatLandingPage: React.FC<BabySeatLandingPageProps> = ({
         <div className="absolute inset-0 z-0 w-full h-full">
           <Image
             src="/images/innova-zenix.jpg"
-            alt="Toyota Innova Zenix family Bali airport transfer with baby car seat"
+            alt="Toyota Innova family Bali airport transfer with baby car seat"
             fill
             priority
             fetchPriority="high"

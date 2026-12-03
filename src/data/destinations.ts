@@ -45,7 +45,7 @@ export interface Destination {
   trafficTip: string;
   rates: {
     standard: number; // IDR (Veloz/Avanza)
-    comfort: number;  // IDR (Innova Zenix)
+    comfort: number;  // IDR (Toyota Innova)
     luxury: number;   // IDR (Toyota Alphard VIP)
     van: number;      // IDR (HiAce Premio 12 Pax)
   };
@@ -151,7 +151,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-kerobokan",
     description: "Charming expat and villa neighborhood nestled between stylish Seminyak and vibrant Canggu.",
     metaDescription: "Kerobokan and Umalas villa stays, 40 min from DPS between Seminyak and Canggu. Door-to-door private transfer from {price}.",
-    popularHotels: ["Berry Amour Romantic Villas", "The Dusun", "Villa Komea", "Umalas Hotel & Residence"],
+    popularHotels: ["Berry Amour Romantic Villas", "The Dusun", "Villa Komea", "Umalas Hotel & Residence", "Theanna Eco Villa & Spa", "Maca Villas & Spa"],
     trafficTip: "Drivers utilize shortcut routes to bypass sunset traffic along Jl. Kerobokan.",
     rates: {
       standard: 275000,
@@ -302,7 +302,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-tanah-lot",
     description: "Home to Bali's iconic sea temple at Tanah Lot, royal Mengwi Taman Ayun temple, and peaceful western rice plains.",
     metaDescription: "Tanah Lot sea temple and Tabanan resort transfers, 75 min from DPS. {price} all-in, flight tracking and free 60-min waiting.",
-    popularHotels: ["Pan Pacific Bali / Nirwana", "Natya Hotel Tanah Lot", "De Moksha Eco Friendly Boutique Resort"],
+    popularHotels: ["Soori Bali", "Nirjhara Bali", "WakaGangga", "Natya Hotel Tanah Lot", "De Moksha Eco Friendly Boutique Resort"],
     trafficTip: "Sunset visitors flock to Tanah Lot temple between 4:30 PM and 6:30 PM.",
     rates: {
       standard: 400000,
@@ -323,7 +323,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-klungkung",
     description: "Historic royal capital of Bali and traditional salt-farming coast, gateway to Nusa Penida fast boats from Kusamba.",
     metaDescription: "Klungkung and Kusamba Port transfers via the east coast bypass, 75 min from DPS. Private car from {price}, live flight tracking.",
-    popularHotels: ["Wyndham Tamansari Jivva Resort", "Mara River Safari Lodge"],
+    popularHotels: ["Wyndham Tamansari Jivva Resort", "Mara River Safari Lodge", "Komune Resort & Beach Club Keramas", "Komaneka at Keramas Beach"],
     trafficTip: "Smooth drive via the Prof. Dr. Ida Bagus Mantra East Coast Bypass highway.",
     rates: {
       standard: 400000,
@@ -369,7 +369,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-padangbai",
     description: "Gili Islands ferry port at Padangbai, serene Candidasa beachfront, Alila Manggis, and authentic East Bali royal palaces.",
     metaDescription: "Catch your Gili Islands ferry at Padangbai, or Candidasa beach hotels, 2 hrs from DPS. From {price}, door-to-door drop-off.",
-    popularHotels: ["Alila Manggis", "Candi Beach Resort & Spa", "Wapa di Ume Sidemen", "Samanvaya Luxury Resort"],
+    popularHotels: ["Alila Manggis", "Amankila Manggis", "Candi Beach Resort & Spa", "Ramayana Candidasa", "Wapa di Ume Sidemen", "Samanvaya Luxury Resort"],
     trafficTip: "Bypass highway gives a smooth ride all the way past Kusamba towards Padangbai and Candidasa.",
     rates: {
       standard: 850000,
@@ -390,7 +390,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-munduk",
     description: "Cool mountain highlands, misty waterfalls, coffee estates, and iconic Ulun Danu Beratan water temple.",
     metaDescription: "Munduk highlands, Bedugul and Ulun Danu Beratan temple, 3 hrs from DPS. {price} with a mountain-experienced chauffeur.",
-    popularHotels: ["Munduk Moding Plantation", "Sanak Retreat Bali", "Munduk Cabins", "Handara Golf & Resort"],
+    popularHotels: ["Munduk Moding Plantation", "Elevate Bali by Hanging Gardens", "Sanak Retreat Bali", "Munduk Cabins", "Puri Lumbung Cottages", "Handara Golf & Resort"],
     trafficTip: "Winding scenic mountain ascent through Bedugul; our chauffeurs are experienced with mountain terrain.",
     rates: {
       standard: 850000,
@@ -413,7 +413,7 @@ export const BALI_DESTINATIONS: Destination[] = [
     slug: "bali-airport-transfer-to-lovina",
     description: "Tranquil northern Bali coastline famous for sunrise dolphin watching boat tours, calm seas, and historical Singaraja city.",
     metaDescription: "Lovina dolphin tours and Singaraja hotels, 3.5 hrs from DPS. Fixed {price} for the whole car, comfy AC ride with a rest stop.",
-    popularHotels: ["The Damai Lovina", "Padmasari Resort", "Puri Bagus Lovina"],
+    popularHotels: ["The Damai Lovina", "The Lovina Bali", "Padmasari Resort", "Puri Bagus Lovina", "Nugraha Lovina Seaview Resort"],
     trafficTip: "Mountain pass traverse. Free refreshment stop upon request at zero extra charge.",
     rates: {
       standard: 850000,
@@ -476,7 +476,7 @@ export const FLEET_DETAILS = [
     id: "comfort",
     name: "Comfort Car",
     shortLabel: "Comfort Car (Innova, 1-5 Pax)",
-    model: "Toyota Innova Zenix",
+    model: "Toyota Innova",
     tagline: "Extra legroom & smooth ride for families",
     passengers: 5,
     luggage: 4,

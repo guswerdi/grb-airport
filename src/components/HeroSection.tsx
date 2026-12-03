@@ -67,7 +67,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             ) : (
               <>
                 Skip terminal taxi haggling with a reliable 24/7 airport pickup service from Denpasar (DPS)—budget-friendly flat rates from{" "}
-                <strong>IDR 250,000 per vehicle</strong> across Standard Avanza, Comfort Innova Zenix, 12-seat HiAce, and VIP Toyota Alphard. Includes Circle K exit-gate meet &amp; greet, 60-minute free wait, optional baby car seats (IDR 50K), and zero deposit.
+                <strong>IDR 250,000 per vehicle</strong> across Standard Avanza, Comfort Toyota Innova, 12-seat HiAce, and VIP Toyota Alphard. Includes Circle K exit-gate meet &amp; greet, 60-minute free wait, optional baby car seats (IDR 50K), and zero deposit.
               </>
             )}
           </p>

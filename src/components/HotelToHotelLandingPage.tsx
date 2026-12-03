@@ -752,7 +752,7 @@ export const HotelToHotelLandingPage: React.FC = () => {
                   <span>4 Private Vehicle Tiers</span>
                 </div>
                 <p className="text-slate-600 leading-relaxed">
-                  Standard Avanza (1–4 pax), Comfort Innova Zenix (1–5 pax),
+                  Standard Avanza (1–4 pax), Comfort Toyota Innova (1–5 pax),
                   12-seat HiAce Van, and VIP Toyota Alphard.
                 </p>
               </div>

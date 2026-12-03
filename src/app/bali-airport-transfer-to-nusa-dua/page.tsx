@@ -46,7 +46,7 @@ export default async function NusaDuaRoutePage() {
   const faqs = [
     {
       question: "How much is a taxi fare or private transfer from Bali Airport to Nusa Dua?",
-      answer: `Our fixed all-inclusive rate from Bali Airport (DPS) to Nusa Dua (ITDC beachfront enclave) is ${idrEn(nusaDuaDest.rates.standard)} (~${formatPrice(nusaDuaDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(nusaDuaDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(nusaDuaDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(nusaDuaDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Nusa Dua Hills / Sawangan (Apurva Kempinski, Ritz-Carlton, Hilton), rates start from IDR 275,000. Bali Mandara Ocean Tollway fees are 100% included.`,
+      answer: `Our fixed all-inclusive rate from Bali Airport (DPS) to Nusa Dua (ITDC beachfront enclave) is ${idrEn(nusaDuaDest.rates.standard)} (~${formatPrice(nusaDuaDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(nusaDuaDest.rates.comfort)} per Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(nusaDuaDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(nusaDuaDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Nusa Dua Hills / Sawangan (Apurva Kempinski, Ritz-Carlton, Hilton), rates start from IDR 275,000. Bali Mandara Ocean Tollway fees are 100% included.`,
     },
     {
       question: "How far is Bali Airport to Nusa Dua and how long does the drive take?",

@@ -170,7 +170,7 @@ export const AboutPageContent: React.FC<AboutPageContentProps> = ({
             <div className="relative h-64 sm:h-72 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
               <Image
                 src="/images/innova-zenix.jpg"
-                alt="Toyota Innova Zenix private airport transfer vehicle in Bali"
+                alt="Toyota Innova private airport transfer vehicle in Bali"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"

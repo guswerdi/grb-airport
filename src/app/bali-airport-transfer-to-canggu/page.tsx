@@ -45,7 +45,7 @@ export default async function CangguRoutePage() {
   const faqs = [
     {
       question: "How much is a taxi fare or private transfer from Bali Airport to Canggu?",
-      answer: `Our fixed price from Bali Airport (DPS) to Canggu (including Berawa, Batu Bolong, Echo Beach, and Pererenan) is ${idrEn(cangguDest.rates.standard)} (~${formatPrice(cangguDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(cangguDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(cangguDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(cangguDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included.`,
+      answer: `Our fixed price from Bali Airport (DPS) to Canggu (including Berawa, Batu Bolong, Echo Beach, and Pererenan) is ${idrEn(cangguDest.rates.standard)} (~${formatPrice(cangguDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(cangguDest.rates.comfort)} per Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(cangguDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(cangguDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included.`,
     },
     {
       question: "Do you offer direct Bali Airport pickup to COMO Uma Canggu, Hotel Tugu, and Berawa/Pererenan villas?",
@@ -65,7 +65,7 @@ export default async function CangguRoutePage() {
     {
       question: "Can I bring my surfboard bag in the car to Canggu?",
       answer:
-        "Yes! For 1–2 standard shortboards (up to 6'4\"), our Avanza/Veloz or Innova Zenix fits them with folded rear seats. For longboards up to 7'6\" or groups of surfers, book our 12-seat Toyota HiAce Premio van.",
+        "Yes! For 1–2 standard shortboards (up to 6'4\"), our Avanza/Veloz or Toyota Innova fits them with folded rear seats. For longboards up to 7'6\" or groups of surfers, book our 12-seat Toyota HiAce Premio van.",
     },
     {
       question: "Are there extra charges if the Canggu shortcut has heavy traffic or my flight lands late?",

@@ -97,7 +97,7 @@ export async function GenericRouteContent({ destination }: { destination: Destin
 
   const regionTip =
     destination.region === "North & East Bali"
-      ? `For this ${destination.durationMinutes} cross-island drive to ${shortName}, our Toyota Innova Zenix (Comfort Car) gives extra legroom for winding mountain and coastal roads, with complimentary coffee/ATM rest stops on request.`
+      ? `For this ${destination.durationMinutes} cross-island drive to ${shortName}, our Toyota Innova (Comfort Car) gives extra legroom for winding mountain and coastal roads, with complimentary coffee/ATM rest stops on request.`
       : destination.region === "Central Bali"
       ? `Village and hillside lanes around ${shortName} can be narrow; share your exact villa pin via WhatsApp before landing so your chauffeur chooses the cleanest access road (HiAce vans may drop you off at the lane entrance where villas forbid wide vans).`
       : `Your chauffeur uses the Bali Mandara Ocean Tollway or bypass arterial roads when beneficial—all electronic toll charges, DPS parking fees, and fuel are 100% included.`;
@@ -113,7 +113,7 @@ export async function GenericRouteContent({ destination }: { destination: Destin
   const faqs = [
     {
       question: `How much is a taxi fare or private transfer from Bali Airport (DPS) to ${shortName}?`,
-      answer: `Flat one-way rates per vehicle are ${idrEn(destination.rates.standard)} (~${formatPrice(destination.rates.standard, "USD", fx.rates)}) for a Standard Car (Avanza/Veloz, 1–4 pax), ${idrEn(destination.rates.comfort)} for a Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(destination.rates.van)} for a 12-seat HiAce van, and ${idrEn(destination.rates.luxury)} for a VIP Luxury Toyota Alphard (1–5 pax). Same flat rate 24/7 with zero midnight surcharge.`,
+      answer: `Flat one-way rates per vehicle are ${idrEn(destination.rates.standard)} (~${formatPrice(destination.rates.standard, "USD", fx.rates)}) for a Standard Car (Avanza/Veloz, 1–4 pax), ${idrEn(destination.rates.comfort)} for a Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(destination.rates.van)} for a 12-seat HiAce van, and ${idrEn(destination.rates.luxury)} for a VIP Luxury Toyota Alphard (1–5 pax). Same flat rate 24/7 with zero midnight surcharge.`,
     },
     {
       question: `Do you offer direct Bali Airport pickup to ${resortFaqList} and other ${shortName} resorts?`,

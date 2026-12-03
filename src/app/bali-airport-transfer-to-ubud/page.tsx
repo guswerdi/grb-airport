@@ -46,7 +46,7 @@ export default async function UbudRoutePage() {
   const faqs = [
     {
       question: "How much is a taxi fare or private transfer from Bali Airport to Ubud?",
-      answer: `Our guaranteed fixed price from Bali Airport (DPS) to Central Ubud is ${idrEn(ubudDest.rates.standard)} (~${formatPrice(ubudDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(ubudDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(ubudDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(ubudDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Tegallalang and Payangan north of Ubud, rates start from IDR 450,000. All tolls, airport parking, and fuel are included with zero midnight surcharge.`,
+      answer: `Our guaranteed fixed price from Bali Airport (DPS) to Central Ubud is ${idrEn(ubudDest.rates.standard)} (~${formatPrice(ubudDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(ubudDest.rates.comfort)} per Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(ubudDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(ubudDest.rates.luxury)} per VIP Luxury Toyota Alphard. For Tegallalang and Payangan north of Ubud, rates start from IDR 450,000. All tolls, airport parking, and fuel are included with zero midnight surcharge.`,
     },
     {
       question: "Do you drop off at Four Seasons Sayan, Mandapa Ritz-Carlton, Viceroy Bali, and Ubud resorts?",

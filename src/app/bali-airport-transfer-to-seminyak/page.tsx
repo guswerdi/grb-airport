@@ -45,7 +45,7 @@ export default async function SeminyakRoutePage() {
   const faqs = [
     {
       question: "How much is a taxi fare or private transfer from Bali Airport to Seminyak?",
-      answer: `Our fixed price from Bali Airport (DPS) to Seminyak and Petitenget is ${idrEn(seminyakDest.rates.standard)} (~${formatPrice(seminyakDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(seminyakDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(seminyakDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(seminyakDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included with zero midnight surcharge.`,
+      answer: `Our fixed price from Bali Airport (DPS) to Seminyak and Petitenget is ${idrEn(seminyakDest.rates.standard)} (~${formatPrice(seminyakDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(seminyakDest.rates.comfort)} per Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(seminyakDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(seminyakDest.rates.luxury)} per VIP Luxury Toyota Alphard. All airport parking, fuel, and 60 minutes free wait are included with zero midnight surcharge.`,
     },
     {
       question: "Do you offer direct Bali Airport pickup to W Bali Seminyak, Hotel Indigo, and Potato Head Suites?",

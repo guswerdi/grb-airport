@@ -445,7 +445,7 @@ export function TermsAndPoliciesContent() {
                     </div>
                     <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
                       <p className="font-bold text-slate-900 mb-1">Comfort SUV</p>
-                      <p className="text-slate-500 mb-1">Toyota Innova Zenix</p>
+                      <p className="text-slate-500 mb-1">Toyota Innova</p>
                       <p className="text-emerald-700 font-semibold">Max 5 Pax + 4 Large Suitcases</p>
                     </div>
                     <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5">

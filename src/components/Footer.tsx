@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/#fleet" className="inline-flex items-center min-h-7 py-1 hover:text-white transition-colors">
-                  Toyota Innova Zenix (Comfort SUV)
+                  Toyota Innova (Comfort SUV)
                 </Link>
               </li>
 

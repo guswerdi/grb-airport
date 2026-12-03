@@ -38,14 +38,14 @@ export default async function UluwatuRoutePage() {
   const tips = [
     "Uluwatu is approximately 22 km south of Ngurah Rai Airport (DPS), taking 40–50 minutes off-peak and 55–70 minutes during sunset temple hours.",
     "Roads in the Bukit peninsula (Pecatu, Bingin, Balangan, Padang Padang) can be steep and winding; our local Balinese chauffeurs navigate every cliffside turn and steep villa driveway with care.",
-    "Staying at a 5-star clifftop resort like Bulgari, Alila Villas, Six Senses, Jumeirah Bali, or Umana Bali? Our Comfort Innova Zenix or VIP Toyota Alphard offers an ultra-smooth arrival.",
+    "Staying at a 5-star clifftop resort like Bulgari, Alila Villas, Six Senses, Jumeirah Bali, or Umana Bali? Our Comfort Toyota Innova or VIP Toyota Alphard offers an ultra-smooth arrival.",
     "Need an Uluwatu to airport return transfer? Schedule pickup 4.5 hours before International flights (3.5 hours for Domestic)—online apps like Grab/Gojek are often restricted in Uluwatu cliff zones.",
   ];
 
   const faqs = [
     {
       question: "How much is a taxi fare or private transfer from Bali Airport to Uluwatu?",
-      answer: `Our fixed price from Bali Airport (DPS) to Uluwatu, Pecatu, Bingin, Balangan, and Padang Padang is ${idrEn(uluwatuDest.rates.standard)} (~${formatPrice(uluwatuDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(uluwatuDest.rates.comfort)} per Comfort Car (Innova Zenix, 1–5 pax), ${idrEn(uluwatuDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(uluwatuDest.rates.luxury)} per VIP Luxury Toyota Alphard. All fuel, tolls, and airport parking are included.`,
+      answer: `Our fixed price from Bali Airport (DPS) to Uluwatu, Pecatu, Bingin, Balangan, and Padang Padang is ${idrEn(uluwatuDest.rates.standard)} (~${formatPrice(uluwatuDest.rates.standard, "USD", fx.rates)}) per Standard Car (Toyota Avanza, 1–4 pax), ${idrEn(uluwatuDest.rates.comfort)} per Comfort Car (Toyota Innova, 1–5 pax), ${idrEn(uluwatuDest.rates.van)} per Big Van (12-seat HiAce), and ${idrEn(uluwatuDest.rates.luxury)} per VIP Luxury Toyota Alphard. All fuel, tolls, and airport parking are included.`,
     },
     {
       question: "Do you drop off at Bulgari Resort, Alila Villas Uluwatu, Six Senses, Jumeirah Bali, and Umana Bali?",
